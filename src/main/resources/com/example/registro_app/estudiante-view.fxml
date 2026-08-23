@@ -24,6 +24,6 @@
    <TextField fx:id="txtNotaEstudiante" />
    <Label text="Notas" />
    <TextField fx:id="txtNota" />
-    <Button fx:id="vtnGuardar" text="Guardar " />
+    <Button fx:id="vtnGuardar" onAction="#onGuardarClick" text="Guardar " />
    <Label fx:id="lblPromedio" text="Promedio:" />
 </VBox>
